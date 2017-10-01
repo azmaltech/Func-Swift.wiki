@@ -1,5 +1,7 @@
  var imagePicker = UIImagePickerController()
+
     func imageViewClick(sender: AnyObject){
+
         print("image view click")
         imagePicker.delegate = self
        // self.profileImage.setTitleColor(UIColor.white, for: .normal)
