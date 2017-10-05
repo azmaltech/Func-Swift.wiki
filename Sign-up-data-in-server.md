@@ -85,7 +85,35 @@ https://stackoverflow.com/questions/41506461/swift-3-script-does-not-run-php-scr
         }
         
        
+            func createAccountBtnClick(_ sender: Any)
+    {
+        print("create Account Btn Click")
         
+         //let url = NSURL(string: Configuration.URL_REGISTER)
+        
+        let request = NSMutableURLRequest(url: NSURL(string: Configuration.URL_REGISTER)! as URL)
+        request.httpMethod = "POST"
+        let postString = "a=\(userFirstName.text!)&b=\(userPassword.text!)&c=\(userEmail.text!)&d=\(userPhoneNumber.text!)"
+        request.httpBody = postString.data(using: String.Encoding.utf8)
+        
+        let task = URLSession.shared.dataTask(with: request as URLRequest) {
+            data, response, error in
+            
+            if error != nil {
+                print("error=\(error)")
+                return
+            }
+            
+            print("response = \(response)")
+            
+            let responseString = NSString(data: data!, encoding: String.Encoding.utf8.rawValue)
+            print("responseString = \(responseString)")
+        }
+        task.resume()
+        
+        
+    }
+
   
     
 ////        if (userFirstName.text != "") && (userLastName.text != "") && (userEmail.text != "") && (userPhoneNumber.text != "") && (userPassword.text != "") {
