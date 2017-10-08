@@ -24,4 +24,5 @@ self.dismiss(animated: true, completion: nil)
 // four way
 self.dismiss(animated: true, completion: nil)
 
-
+// inside cell presentView control
+ self.window?.rootViewController?.present(alertController, animated: true, completion: nil)
