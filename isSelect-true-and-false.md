@@ -1,4 +1,26 @@
-    // it is ok
+    
+    func boxBtnClick(){
+        print("box Btn click")
+        
+        if (boxBtn.isSelected == true)
+        {
+          
+            boxBtn.setImage(UIImage(named: "empty_box"), for: UIControlState.normal)
+            boxBtn.isSelected = false
+        }
+        else
+        {
+            
+   
+            boxBtn.setImage(UIImage(named: "check_box"), for: UIControlState.selected)
+            boxBtn.isSelected = true
+        }
+    }
+
+
+
+
+// it is ok
     func heartBtnClick(_ sender: Any) {
         heartBtn.isSelected = !heartBtn.isSelected
         // toggle the selected property, just a simple BOOL
