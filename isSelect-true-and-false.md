@@ -20,12 +20,19 @@
 
 
 
-// it is ok
+// it is ok 2222
+    let heartBtn: UIButton = {
+       
+        let btn = UIButton()
+        btn.setImage(UIImage(named: "heart_white_copy"), for: .normal)
+        btn.setImage(UIImage(named: "heart_red_copy"), for: .selected)
+        return btn
+    }()
     func heartBtnClick(_ sender: Any) {
         heartBtn.isSelected = !heartBtn.isSelected
         // toggle the selected property, just a simple BOOL
     }
-    
+    ***********
     //    it is ok
     
     //    func heartBtnClick(_ sender: Any) {
