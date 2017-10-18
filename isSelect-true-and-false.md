@@ -1,4 +1,5 @@
-    let heartBtn: UIButton = {
+   // best
+ let heartBtn: UIButton = {
        
         let btn = UIButton()
 btn.setImage(UIImage(named: "heart_white_copy"), for: .normal)
@@ -23,7 +24,7 @@ btn.setImage(UIImage(named: "heart_white_copy"), for: .normal)
             }
     }
         
-**************
+************** *****
     func boxBtnClick(){
         print("box Btn click")
         
