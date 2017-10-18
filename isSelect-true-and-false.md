@@ -1,4 +1,29 @@
+    let heartBtn: UIButton = {
+       
+        let btn = UIButton()
+btn.setImage(UIImage(named: "heart_white_copy"), for: .normal)
+      
+        return btn
+    }()
     
+ func heartBtnClick(){
+            print("box Btn click")
+            
+            if (heartBtn.isSelected == true)
+            {
+               
+                heartBtn.setImage(UIImage(named: "whiteHeartwithRedColorBorderImage"), for: UIControlState.normal)
+                heartBtn.isSelected = false
+            }
+            else
+            {
+               heartBtn.setImage(UIImage(named: "redheartImage"), for: UIControlState.selected)
+                heartBtn.isSelected = true
+              
+            }
+    }
+        
+**************
     func boxBtnClick(){
         print("box Btn click")
         
