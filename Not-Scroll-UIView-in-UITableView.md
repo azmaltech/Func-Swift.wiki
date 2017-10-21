@@ -20,3 +20,7 @@
     }
 
 https://stackoverflow.com/questions/15316454/ios-prevent-subview-of-tableview-from-scrolling-with-tableview
+
+//    override func scrollViewDidScroll(_ scrollView: UIScrollView) {
+//        iv.frame = CGRect(x: ivOrigin.x, y: ivOrigin.y + tableView.bounds.origin.y, width: iv.frame.size.width, height: iv.frame.size.height)
+//    }
