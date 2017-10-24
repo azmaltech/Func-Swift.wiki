@@ -1,6 +1,7 @@
 override func viewDidLoad()
 {
     super.viewDidLoad()
+
     Button1.tag=1
     Button1.addTarget(self,action:#selector(buttonClicked),
                       for:.touchUpInside)
@@ -15,8 +16,10 @@ override func viewDidLoad()
 
 func buttonClicked(sender:UIButton)
 {
+
     switch sender.tag
     {
+
         case 1: print("1")     //when Button1 is clicked...
             break
         case 2: print("2")     //when Button2 is clicked...
