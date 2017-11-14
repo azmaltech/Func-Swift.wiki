@@ -4,7 +4,7 @@
         
                         let rect = NSString(string: statusText).boundingRect(with: CGSize(width: view.frame.width, height: 1000), options: NSStringDrawingOptions.usesFontLeading.union(NSStringDrawingOptions.usesLineFragmentOrigin), attributes: [NSFontAttributeName: UIFont.systemFont(ofSize: ConversationSize.width / 30)], context: nil)  // take font size from collectionViewCell textView font size
         
-                        let knownHeight: CGFloat = ConversationSize.width / 7  // together all collectionViewCell height size
+                        let knownHeight: CGFloat = view.frame.width / 7  // together all collectionViewCell height size
         
                         return CGSize(width: view.frame.width, height: rect.height + knownHeight + 10)
                     }
