@@ -72,6 +72,7 @@
     @IBOutlet weak var wv: UIWebView!
     
   override func viewDidLoad() {
+
         super.viewDidLoad()
 
      let url = URL(string: "http://www.youtube.com/watch?v=fDXWW5vX-64")
