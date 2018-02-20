@@ -1,6 +1,7 @@
-  **first**
+  **First**
 
  if let ytLink = youTubeLinkArray[indexPath.row].link {
+
          print("ytLink \(ytLink)")
                 //cell.youtubeLink = ytLink
                 
@@ -19,10 +20,8 @@
                 
                 
             } else {
+}
 
-           
-
-            }
 **Second**
  @IBOutlet weak var wv: UIWebView!
     
@@ -36,14 +35,16 @@
 
     
     func loadYoutube(videoID:String) {
+
         guard
             let youtubeURL = URL(string: "https://www.youtube.com/embed/\(videoID)")
             else { return }
+
         wv.loadRequest( URLRequest(url: youtubeURL) )
     }
 
 **Third**
-     let webView = UIWebView() // Position your player frame here
+     let webView = UIWebView()    // Position your player frame here
 
         webView.translatesAutoresizingMaskIntoConstraints = false
         self.view.addSubview(webView)
