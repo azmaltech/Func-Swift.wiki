@@ -8,3 +8,10 @@
             textToSpeech(sendText: ttsText)
         }
       }
+
+
+    func collectionView(_ collectionView: UICollectionView, willDisplay cell: UICollectionViewCell, forItemAt indexPath: IndexPath) {
+        print("drag lastCellForRowAtIndex  \(indexPath.row)")
+         print("tts text in down \(ttsText)")
+        textToSpeech(sendText: ttsText)
+    }
