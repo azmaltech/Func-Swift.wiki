@@ -18,11 +18,11 @@ navigation.pushViewController(SignInViewController(), animated: true)
 
 // three way
    _ = navigationController?.popViewController(animated: true)
-self.dismiss(animated: true, completion: nil)
+     self.dismiss(animated: true, completion: nil)
 
 
-// four way
-self.dismiss(animated: true, completion: nil)
+    // four way
+    self.dismiss(animated: true, completion: nil)
 
-// inside cell presentView control
- self.window?.rootViewController?.present(alertController, animated: true, completion: nil)
+     // inside cell presentView control
+    self.window?.rootViewController?.present(alertController, animated: true, completion: nil)
