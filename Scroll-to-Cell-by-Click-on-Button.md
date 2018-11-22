@@ -5,7 +5,22 @@
      }
 
  // method one
-  @objc func  nextPageButtonClicked(_ sender: AnyObject) {
+    @objc func arrowRightBtnClick(sender:UIButton!) {
+
+       print("click to go next \n")
+
+        let collectionBounds = self.collectionView?.bounds
+        let contentOffset = CGFloat(floor((self.collectionView?.contentOffset.x)! + (collectionBounds?.size.width)!))
+        self.moveToFrame(contentOffset: contentOffset)
+    }
+    func moveToFrame(contentOffset : CGFloat) {
+        let frame: CGRect = CGRect(x : contentOffset ,y : (self.collectionView?.contentOffset.y)! ,width : (self.collectionView?.frame.width)!,height : (self.collectionView?.frame.height)!)
+        self.collectionView?.scrollRectToVisible(frame, animated: false)
+    }
+    
+
+    //  method two
+ @objc func  nextPageButtonClicked(_ sender: AnyObject) {
         
         let visibleItems: NSArray = self.collectionView.indexPathsForVisibleItems as NSArray
         
@@ -22,17 +37,3 @@
     }
 
 
-    //  method two
-    @objc func arrowRightBtnClick(sender:UIButton!) {
-
-       print("click to go next \n")
-
-        let collectionBounds = self.collectionView?.bounds
-        let contentOffset = CGFloat(floor((self.collectionView?.contentOffset.x)! + (collectionBounds?.size.width)!))
-        self.moveToFrame(contentOffset: contentOffset)
-    }
-    func moveToFrame(contentOffset : CGFloat) {
-        let frame: CGRect = CGRect(x : contentOffset ,y : (self.collectionView?.contentOffset.y)! ,width : (self.collectionView?.frame.width)!,height : (self.collectionView?.frame.height)!)
-        self.collectionView?.scrollRectToVisible(frame, animated: false)
-    }
-    
