@@ -1,1 +1,0 @@
-UIApplication.shared.openURL(URL(string: "http//www.azmalonline.com")!)
